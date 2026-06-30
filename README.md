@@ -166,26 +166,6 @@ The project includes the following visualizations:
 
 ---
 
-## 📁 Repository Structure
-
-```
-├── data/
-│   ├── orders.csv
-│   ├── pizzas.csv
-│   ├── pizza_types.csv
-│   └── order_details.csv
-├── notebooks/
-│   └── analysis.ipynb
-├── visualizations/
-│   ├── monthly_revenue_bubble.png
-│   ├── daily_revenue_heatmap.png
-│   ├── box_plots.png
-│   └── pizza_performance_heatmap.png
-├── reports/
-│   └── final_submission.pdf
-└── README.md
-```
-
 ---
 
 ## 👤 Author
